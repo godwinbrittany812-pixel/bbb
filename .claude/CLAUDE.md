@@ -6,7 +6,7 @@ Workspace for printable and book projects.
 - Five parts. Contents page, then Meet the Mains (picture + funny fact each). Page number on every page, front/back margins, little notes, color comic art
 - Plot: moves from Austin, TX to North Carolina; lies about being a champion bull rider; friends build robot bull "Bullzilla" in a high-tech treehouse; lie blows up; he confesses and stops the runaway bull
 - Title: I CAN EXPLAIN! One New Kid, One Giant Lie, and One Runaway Robot Bull (Book 1 of the "I Can Explain!" series)
-- Files: i-can-explain/ (manuscript/*.txt -> build.py makes the interior PDF, cover.py the wrap cover). Author name placeholder is AUTHOR in build.py
+- Files: i-can-explain/ (manuscript/*.txt -> build.py makes the interior PDF, cover.py the wrap cover). Author: Brittany Godwin (AUTHOR in build.py)
 - Print-size art: export Canva design DAHe4ybuDQA, page n -> ART_DIR/000n.jpg (page 23 is cropped to 2160x1440 from top left)
 - Canva art ids: Jonathan MAHe491Frfs, Theo MAHe45VfByo, Wren MAHe47vyq9M, Brock MAHe4xXS12c, Brisket (dog) MAHe44wiYJk, GARY (computer) MAHe45qBua4, Lucy MAHe42dWbtg, Principal Thornbuckle MAHe4xdwZJw
 

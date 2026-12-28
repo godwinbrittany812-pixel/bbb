@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
-AUTHOR = "[AUTHOR NAME]"
+AUTHOR = "Brittany Godwin"
 COLORS = ["#e4572e", "#2a9d5c", "#c1272d", "#2b6cb0", "#7b3fa0"]
 IMG = {  # key in the manuscript -> page number of the art export
     "cover": 2, "p1": 3, "p2": 4, "p3": 5, "p4": 6, "p5": 7, "boxes": 11, "shoe": 12, "van": 13, "mic": 14,
