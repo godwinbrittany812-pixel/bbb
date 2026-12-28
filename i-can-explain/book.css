@@ -1,0 +1,111 @@
+/* 6x9 trim + .125in bleed on top, bottom and outside edge */
+@page { size: 6.125in 9.25in; background: #fffdf6; }
+@page :right { margin: .8in .72in .92in .8in;
+  @bottom-right { content: counter(page); font: 15pt Bangers; color: #fff; background: #222; width: .5in; height: .3in;
+    text-align: center; vertical-align: middle; border-radius: .15in; margin-top: .12in; margin-bottom: .5in; }
+  @top-right { content: string(chap); font: 10pt Hand; color: #777; vertical-align: bottom; padding-bottom: .1in; } }
+@page :left { margin: .8in .8in .92in .72in;
+  @bottom-left { content: counter(page); font: 15pt Bangers; color: #fff; background: #222; width: .5in; height: .3in;
+    text-align: center; vertical-align: middle; border-radius: .15in; margin-top: .12in; margin-bottom: .5in; }
+  @top-left { content: "I CAN EXPLAIN!"; font: 10pt Hand; color: #777; vertical-align: bottom; padding-bottom: .1in; } }
+@page opener { margin: 0; @bottom-left { content: none } @bottom-right { content: none } @top-left { content: none } @top-right { content: none } }
+@page plain { background: #fff; @top-left { content: none } @top-right { content: none } }
+
+body { font: 13.5pt/1.5 Andika; color: #1b1b1b; margin: 0; }
+p { margin: 0 0 .13in; orphans: 2; widows: 2; }
+h1, h2, h4 { font-family: Bangers; font-weight: 400; margin: 0; letter-spacing: .5pt; }
+
+.opener { page: opener; break-before: page; break-after: page; width: 6.125in; height: 9.25in; background-size: cover;
+  background-position: center; position: relative; }
+.banner { position: absolute; left: .75in; right: .75in; bottom: .9in; background: #fffdf6; border: 4pt solid; border-radius: .16in;
+  padding: .07in .2in .09in; text-align: center; }
+.banner h1 { font-size: 19pt; line-height: 1.1; }
+.banner h2 { font-size: 25pt; line-height: 1.15; }
+.banner p { font: 13pt/1.2 Hand; margin: .02in 0 0; }
+.pn { position: absolute; bottom: .5in; left: 2.8in; width: .52in; height: .3in; line-height: .3in; background: #fff; border-radius: .15in;
+  text-align: center; font: 15pt/.3in Bangers; }
+.pn::before { content: counter(page); }
+
+.ch { break-before: page; }
+.chead { margin: .1in 0 .25in; break-after: avoid; }
+.chead h2 { font-size: 29pt; line-height: 1.1; string-set: chap content(); }
+.cnum { font: 24pt/.56in Bangers; color: #fff; width: .56in; height: .56in; border-radius: 50%; text-align: center; border: 2.5pt solid #111;
+  margin-bottom: .1in; }
+.extra p { margin-bottom: .12in; }
+
+.pic { break-inside: avoid; margin: .1in 0 .2in; }
+.pic img { width: 100%; border: 2.5pt solid #111; border-radius: .08in; display: block; box-sizing: border-box; }
+
+.note { break-inside: avoid; background: #fff3a3; border: 1pt solid #d9c34a; margin: .22in .22in .25in; padding: .2in .22in .1in;
+  transform: rotate(-1.2deg); position: relative; }
+.note:nth-of-type(even) { transform: rotate(1.1deg); background: #ffd9e4; border-color: #e09ab0; }
+.tape { position: absolute; top: -.1in; left: 38%; width: .9in; height: .2in; background: #cfe6ef; opacity: .85; }
+.note h4 { font-size: 15pt; color: #b3341b; line-height: 1.2; }
+.note p { font: 15pt/1.25 Hand; }
+
+.list { background: #eef6ff; border: 1.5pt solid #8fb4d9; border-left: 7pt solid #e4572e; border-radius: .06in; margin: .12in 0 .22in;
+  padding: .13in .18in .06in; box-decoration-break: clone; }
+.list h4 { font-size: 16pt; line-height: 1.15; margin-bottom: .08in; color: #1f4e79; break-after: avoid; }
+.list ol, .list ul { margin: 0; padding: 0 0 0 .28in; }
+.list ul { list-style: none; padding-left: 0; }
+.list li { font: 14.5pt/1.28 Hand; margin-bottom: .075in; break-inside: avoid; }
+
+.big { break-inside: avoid; text-align: center; margin: .1in 0 .2in; font-family: Bangers; color: #c1272d; background: url(BURST) center / 100% 100% no-repeat; }
+.big span { display: block; padding: .34in .8in; line-height: 1.1; }
+.s1 { font-size: 31pt; } .s2 { font-size: 24pt; } .s3 { font-size: 20pt; }
+.s3 span { padding: .4in .95in; }
+
+.gary { break-inside: avoid; background: #10261a; border: 4pt solid #e07b28; border-radius: .14in; margin: .08in 0 .18in; padding: .1in .16in .11in; }
+.gary b { font: 9pt GaryMono; color: #e07b28; }
+.gary p { font: 12.5pt/1.35 GaryMono; color: #7dff9b; margin: 0; }
+
+.chat { background: #f1f1f4; border: 3pt solid #222; border-radius: .22in; margin: .1in .3in .22in; padding: .1in .16in .12in; break-inside: avoid; }
+.chat h4 { text-align: center; font-size: 12pt; color: #555; margin-bottom: .05in; }
+.msg { margin: .05in 0; } .msg.me { text-align: right; }
+.msg span { display: inline-block; font: 13.5pt/1.2 Hand; padding: .05in .13in; border-radius: .13in; background: #dcdce2; max-width: 80%; text-align: left; }
+.msg.me span { background: #2b6cb0; color: #fff; }
+
+.count { break-inside: avoid; break-before: avoid; border-top: 1.5pt dashed #999; margin-top: .25in; padding-top: .08in; font: 13pt Hand; color: #444; }
+.count img { width: .42in; height: .42in; border-radius: 50%; border: 1.5pt solid #111; object-fit: cover; vertical-align: middle; margin-right: .1in; }
+.count b { color: #c1272d; font: 17pt Bangers; }
+
+.titlepage { page: plain; text-align: center; }
+.t1 { font: 66pt/.98 Bangers; color: #e4572e; }
+.t2 { font: 21pt/1.2 Hand; margin: .15in 0; }
+.titlepage img { width: 3.7in; }
+.t3 { font: 19pt Bangers; margin-top: .08in; } .t4 { font: 17pt Andika; }
+.copy { page: plain; break-before: page; font-size: 10.5pt; line-height: 1.45; padding-top: 1.7in; }
+.copy p { margin-bottom: .13in; }
+
+.toc { page: plain; break-before: page; }
+.toc h1 { font-size: 34pt; color: #e4572e; margin-bottom: .1in; }
+.toc a { display: block; text-decoration: none; color: #1b1b1b; break-inside: avoid; }
+.toc a::after { content: leader(dotted) target-counter(attr(href), page); }
+.tp { font: 16pt/1.2 Bangers; color: #fff !important; padding: .05in .12in; border-radius: .06in; margin: .13in 0 .06in; break-after: avoid; }
+.tc { font: 14pt/1.42 Hand; padding: 0 .12in; }
+.tc b { display: inline-block; width: .33in; font: 14pt Bangers; }
+
+.main { page: plain; break-before: page; text-align: center; }
+.mt { font: 34pt/1 Bangers; color: #e4572e; margin-bottom: .1in; }
+.main h2 { font-size: 27pt; line-height: 1.1; color: #1f4e79; }
+.who { font: 14.5pt/1.25 Hand; margin: .04in 0 .1in; }
+.main img { width: 3.7in; border: 3pt solid #111; border-radius: .1in; }
+.first img { width: 3.1in; }
+.fact { background: #fff3a3; border: 1pt solid #d9c34a; font: 15pt/1.25 Hand; padding: .1in .15in; margin: .13in 0 .12in; text-align: left; }
+.fact b { font: 15pt Bangers; color: #b3341b; }
+.row { font: 14.5pt/1.3 Hand; text-align: left; margin-bottom: .03in; }
+
+.poem { background: #fff; border: 1.5pt solid #bbb; padding: .2in .35in .12in; margin: .1in 0 .2in; break-inside: avoid; }
+.poem h4 { font-size: 18pt; margin-bottom: .12in; } .poem p { font: 15pt/1.4 Hand; margin-bottom: .16in; }
+.draw { height: 4.3in; border: 2pt dashed #888; border-radius: .1in; padding: .08in .14in; margin: .1in 0 .15in; break-inside: avoid; background: #fff; }
+.draw h4 { color: #888; font-size: 13pt; }
+.fill { font: 15pt/1.2 Hand; border-bottom: 1.2pt solid #777; padding: .13in 0 .03in; margin-bottom: .06in; min-height: .3in; }
+.pb { break-after: page; }
+.keep { break-inside: avoid; }
+.list b, .row b { font: 14.5pt Bangers; color: #1f4e79; letter-spacing: .3pt; }
+.tight { line-height: 1.42; } .tight p { margin-bottom: .1in; } .tight .big, .tight .pic, .tight .list { margin-bottom: .13in; margin-top: .05in; }
+.extra .list li, .extra .list b { font-size: 13pt; } .extra .list li { margin-bottom: .05in; } .extra .list { margin-bottom: .16in; }
+.extra .poem p { font-size: 14pt; margin-bottom: .1in; } .extra .poem { padding: .13in .3in .05in; } .extra .poem h4 { margin-bottom: .07in; }
+.extra .fill { font-size: 14pt; padding-top: .07in; margin-bottom: .03in; } .extra .chead { margin-bottom: .16in; } .extra .chead h2 { font-size: 26pt; }
+.extra .pic { margin: 0 auto .12in; } .extra .note { margin-top: .18in; margin-bottom: .1in; }
+.pb + .draw { height: 6.7in; }
