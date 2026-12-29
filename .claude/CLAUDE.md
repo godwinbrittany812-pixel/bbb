@@ -10,7 +10,8 @@ Workspace for printable and book projects.
 - Print-size art: export Canva design DAHe4ybuDQA, page n -> ART_DIR/000n.jpg (page 23 is cropped to 2160x1440 from top left)
 - Canva art ids: Jonathan MAHe491Frfs, Theo MAHe45VfByo, Wren MAHe47vyq9M, Brock MAHe4xXS12c, Brisket (dog) MAHe44wiYJk, GARY (computer) MAHe45qBua4, Lucy MAHe42dWbtg, Principal Thornbuckle MAHe4xdwZJw
 
-- Book 1 is finished. For Book 2 or any series work, read i-can-explain/SERIES-BIBLE.md first (characters, places, jokes, art ids, Book 2 hooks)
+- Book 2 (No Girls Allowed) is built in i-can-explain-2/, 190 pages. Art: Canva DAHfCW1VXRk, export jpgs, then letter.py, build.py, cover.py
+- Book 1 is finished. For any series work, read i-can-explain/SERIES-BIBLE.md first (characters, places, jokes, art ids, Book 3 hooks)
 
 # AI strategy
 Use Haiku for simple tasks; Sonnet for main dev; Opus for complex arch or if Sonnet fails 2x.

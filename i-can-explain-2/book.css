@@ -19,6 +19,7 @@ h1, h2, h4 { font-family: Bangers; font-weight: 400; margin: 0; letter-spacing: 
   background-position: center; position: relative; }
 .banner { position: absolute; left: .75in; right: .75in; bottom: .9in; background: #fffdf6; border: 4pt solid; border-radius: .16in;
   padding: .07in .2in .09in; text-align: center; }
+#part3 .banner { bottom: 2.85in; }  /* keep Jonathan's face clear */
 .banner h1 { font-size: 19pt; line-height: 1.1; }
 .banner h2 { font-size: 25pt; line-height: 1.15; }
 .banner p { font: 13pt/1.2 Hand; margin: .02in 0 0; }

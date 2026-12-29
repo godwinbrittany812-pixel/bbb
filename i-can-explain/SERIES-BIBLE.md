@@ -5,7 +5,8 @@ Read this before writing any book in the series. Facts come from the finished Bo
 ## The series
 - Author: Brittany Godwin. For boys 11-13, 7th grade reading level. It has to be funny first, with real heart underneath.
 - Book 1 (finished): *I CAN EXPLAIN! One New Kid, One Giant Lie, and One Runaway Robot Bull*
-- Book 2: no title or plot approved yet. Only the setup under "Book 2 hooks" is in print.
+- Book 2: *No Girls Allowed: One Dumb Sign, One Treehouse War, and One Abominable Snow Machine*. Built, in `i-can-explain-2/`. Facts below.
+- Book 3: only the setup at the end of the Book 2 notes is in print.
 - Title "Howdy, I'm Doomed" was rejected.
 
 ## The formula
@@ -67,9 +68,15 @@ Jonathan moves in October. His dog eats his shoes, so he wears cowboy boots, emb
 - The teaser picture shows two small glowing eyes inside the slide.
 - Never explained: what is down Slide Three, what tickles you in Slide Two, what Milo's real story is.
 
+## Book 2 in short (new facts to keep)
+Slide Three leads to the Den, a round room under the oak with penny-covered walls, a penny machine (*plink*) and an iron door by the creek (a pull door). Steve the possum lives there; he tickles you in Slide Two, and is a mom. Milo is really from the Florida Keys, picks locks (his grandma has a key shop) and had never seen snow. The boys find an old NO GIRLS ALLOWED sign and nail it up; Wren pulls out one nail, takes her chair and builds Fort Anyway (everybody allowed). Prank war. The boys build Abby, the Abominable snow machine, for the Frostival. Wren sends a warning note and a red relief valve; Jonathan hides them in his boot. Abby becomes a snow monster and buries the Den with Lucy inside. Jonathan says \"I can't explain\" and asks Wren for help. Principal Penny Thornbuckle built the Den in 1958; Earl (Granddaddy) Dunleavy made the sign, then added EXCEPT PENNY. COME BACK, which fell off. Waffles the hamster is a girl. New sign: EVERYBODY ALLOWED (KNOCK FIRST). Brisket's count ends at 31.
+
+## Book 3 hooks already in print
+- Mateo may visit at spring break. The penny machine ran out, then dropped one more penny, dated next year.
+
 ## Art (Canva)
 All Book 1 art: design DAHe4ybuDQA. Use these pictures as references so everyone matches:
-Jonathan MAHe491Frfs, Theo MAHe45VfByo, Wren MAHe47vyq9M, Brock MAHe4xXS12c, Brisket MAHe44wiYJk, GARY MAHe45qBua4, Lucy MAHe42dWbtg, Thornbuckle MAHe4xdwZJw, Slide Three teaser MAHe-FrGZZk. Milo has no character sheet yet; he is on page 36 of the design.
+Jonathan MAHe491Frfs, Theo MAHe45VfByo, Wren MAHe47vyq9M, Brock MAHe4xXS12c, Brisket MAHe44wiYJk, GARY MAHe45qBua4, Lucy MAHe42dWbtg, Thornbuckle MAHe4xdwZJw, Slide Three teaser MAHe-FrGZZk. Milo MAHfCcEvB3U, Abby (the Abominable) MAHfCYQ8ZZI. All Book 2 art: design DAHfCW1VXRk; after exporting, run `letter.py` to paint the signs.
 
 Prompt wording that worked: "Match the exact art style of the reference image (thick black ink outlines, flat bright cel-shaded color, halftone dots, funny comic-book cartoon). No text, no letters." Scenes are 3:2 landscape; part openers and the cover are 2:3 portrait. Check each picture for look-alike extras.
 

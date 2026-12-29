@@ -13,38 +13,41 @@ HERE = Path(__file__).parent
 AUTHOR = "Brittany Godwin"
 COLORS = ["#e4572e", "#2a9d5c", "#c1272d", "#2b6cb0", "#7b3fa0"]
 IMG = {  # key in the manuscript -> page number of the art export
-    "cover": 2, "p1": 3, "p2": 4, "p3": 5, "p4": 6, "p5": 7, "boxes": 11, "shoe": 12, "van": 13, "mic": 14,
-    "cafeteria": 15, "champ": 16, "theo": 17, "gary": 18, "kickball": 19, "announce": 20, "build": 21,
-    "training": 22, "cooltable": 23, "batter": 24, "truth": 25, "blanket": 26, "relay": 27, "confess": 28,
-    "brockbull": 29, "zip": 30, "plug": 31, "laugh": 32, "swings": 33, "fix": 34, "bbq": 35, "newkid": 36,
-    "slidecomic": 37, "m_jonathan": 1, "m_theo": 38, "m_wren": 39, "m_brock": 40, "m_brisket": 41, "m_gary": 42,
-    "m_lucy": 43, "m_thornbuckle": 44, "pulldoor": 45, "cannon": 46, "slide3": 47,
+    "cover": 2, "p1": 3, "p2": 4, "p3": 5, "p4": 6, "p5": 7, "coatchain": 11, "eyes": 12, "den": 13, "tickle": 14,
+    "sign": 15, "nail": 16, "chair": 17, "frostival": 18, "fort": 19, "garythird": 20, "googly": 21, "lucyspy": 22,
+    "waffles": 23, "letter": 24, "firstsnow": 25, "festday": 26, "kafloof": 27, "abominable": 28, "lucytrapped": 29,
+    "hammer": 30, "pulldoor": 31, "valve": 32, "shovel": 33, "sorry": 34, "oldphoto": 35, "bentnails": 36,
+    "reopening": 45, "snowday": 46, "penny": 47, "m_jonathan": 1, "m_milo": 37, "m_theo": 38, "m_wren": 39,
+    "m_brock": 40, "m_brisket": 41, "m_gary": 42, "m_lucy": 43, "m_thornbuckle": 44,
 }
 MAINS = [
-    ("jonathan", "Jonathan Reyes", "Age 12. The new kid. Also the one telling you all this.",
-     "He can put on a whole outfit, boots and all, in nine seconds. He once timed it. He was late for the timing.",
-     "Lists. Tacos. Making people laugh.", "Doors. Ponies. Little red lights.", "I can explain."),
+    ("jonathan", "Jonathan Reyes", "Age 12. Not the new kid anymore. Still the one telling you all this.",
+     "He has now owned the same cowboy boots for three whole months. The dog is getting impatient.",
+     "Lists. Tacos. Thursdays.", "Doors. Saying the hard thing out loud.", "I can explain."),
     ("theo", "Theo Okafor", "Age 12. Inventor. Lives over the back fence.",
-     "He has never bought a matching pair of socks. He says matching is \"a waste of a sock.\"",
-     "Bananas. Junk. The word \"statistically.\"", "Spelling bees. Broken promises.", "Why not?"),
-    ("wren", "Wren", "Age 12. Shortest kid in seventh grade. Do not say so.",
-     "She has arm-wrestled every teacher in the school. The gym teacher asked for a rematch. He's still asking.",
-     "Kickball. Hammers. Winning.", "Losing. Waiting. Being called \"cute.\"", "That's the worst plan I ever heard. I'm in."),
-    ("brock", "Brock \"The Wall\" Dunleavy", "Age 13. Runs the Yard. Hasn't lost at kickball since fourth grade.",
-     "There is something in his shirt pocket. It moves. If you ask about it, he'll say it's a pen.",
-     "Kickball. His granddaddy's barbecue.", "Deep water. Questions about the pen.", "Huh."),
-    ("lucy", "Lucy Reyes", "Age 6. Jonathan's sister. Knows everything. Tells everyone.",
-     "Her longest time keeping a secret is eleven seconds. She was asleep for nine of them.",
-     "Facts. Capes. Ants.", "Whispering. It's a waste of a voice.", "Jonathan cried at the gas station."),
-    ("thornbuckle", "Principal Thornbuckle", "Age: Nobody has been brave enough to ask.",
-     "Things found in her hair so far: three pencils, a bus ticket, a spoon, and a second, smaller pair of glasses.",
-     "Quiet halls. Loud megaphones.", "Gum. Running. The printer.", "I RUN A TIGHT SHIP."),
+     "He once built a machine to match his socks. It quit.",
+     "Bananas. Junk. Really big buttons.", "Splinters. Being told \"it's fine.\"", "Statistically, this is safe."),
+    ("wren", "Wren", "Age 12. Built half the treehouse. The half that stays up.",
+     "She can hammer a nail in two hits. She only needs the second one to make a point.",
+     "Kickball. Hammers. Being right.", "Waiting. Crooked nails. Dumb signs.", "That's the worst plan I ever heard. I'm in."),
+    ("brock", "Brock \"The Wall\" Dunleavy", "Age 13. Runs the Yard. Writes poems now. Deal with it.",
+     "He is writing a very long poem about his hamster. Nobody knows how many parts there are. Brock doesn't, either.",
+     "Barbecue. Waffles the hamster. Words that rhyme with Waffles.", "Crying in front of people. (He does it anyway.)", "Huh."),
+    ("milo", "Milo", "Age 12. The new new kid. Mostly coat.",
+     "He told the whole school he wrestled bears in Alaska. So far, the number of bears is zero.",
+     "Granola bars. Dark places. Saying \"wow.\"", "Being asked about the bears.", "Wow."),
+    ("lucy", "Lucy Reyes", "Age 6. Jonathan's sister. Knows everything. Now charges for it.",
+     "She has a price list. Not telling a secret costs more than telling it.",
+     "Facts. Capes. Quarters.", "Being told no without a reason.", "That one's fifty."),
+    ("thornbuckle", "Principal Thornbuckle", "Age: Still nobody brave enough to ask.",
+     "New things found in her hair: a candy cane, a whistle, and a mitten that isn't hers.",
+     "Quiet halls. Loud megaphones.", "Snowballs. Running. Surprises.", "I RUN A TIGHT SHIP."),
     ("gary", "G.A.R.Y.", "Age: Three old laptops and one birthday card. Runs the treehouse.",
-     "He has a list of 1,914 ways to get hurt. Number 1,915 is \"reading the list while walking.\"",
-     "Quiet. Lists. Being asked how he is.", "Loud noises. Sneezers. Surprises.", "I AM NOT NERVOUS. I AM AWARE."),
+     "His list of ways to get hurt is now over 2,000 long. He had to add a whole new section for snow.",
+     "Quiet. Lists. Being asked how he is.", "Loud noises. Arguing. Weather.", "I AM NOT NERVOUS. I AM AWARE."),
     ("brisket", "Brisket", "Age 5. A dog. Named after dinner.",
-     "He has eaten a couch. Not all at once. He isn't an animal. OK, he is an animal.",
-     "Shoes. Sausages. The rug.", "Baths. Being asked to move.", "*Crunch.*"),
+     "This book keeps count of everything he eats. Please do not leave this book near him.",
+     "Shoes. Sausages. Evidence.", "Baths. Being asked to move.", "*Crunch.*"),
 ]
 
 
@@ -99,8 +102,7 @@ def block(kind, val, art):
     if kind == "p":
         return f"<p>{inline(val).replace(chr(10), '<br>')}</p>"
     if kind == "img":
-        cls = "pic sq" if val == "slidecomic" else "pic"
-        return f'<div class="{cls}"><img src="{pic(val)}" alt=""></div>'
+        return f'<div class="pic"><img src="{pic(val)}" alt=""></div>'
     if kind == "note":
         title, _, body = val.partition("::")
         title = title.strip()
@@ -191,16 +193,16 @@ def document(story, back, art, tight=()):
         for key, name, who, fact, likes, nope, says in MAINS)
     front = f"""
 <section class="titlepage"><div class="t1">I CAN<br>EXPLAIN!</div>
-<div class="t2">One New Kid, One Giant Lie,<br>and One Runaway Robot Bull</div>
-<img src="{pic('m_jonathan')}" alt=""><div class="t3">Book 1</div><div class="t4">{AUTHOR}</div></section>
-<section class="copy"><p><b>I Can Explain! One New Kid, One Giant Lie, and One Runaway Robot Bull</b></p>
+<div class="t2">No Girls Allowed<br>One Dumb Sign, One Treehouse War,<br>and One Abominable Snow Machine</div>
+<img src="{pic('sign')}" alt=""><div class="t3">Book 2</div><div class="t4">{AUTHOR}</div></section>
+<section class="copy"><p><b>I Can Explain! No Girls Allowed: One Dumb Sign, One Treehouse War, and One Abominable Snow Machine</b></p>
 <p>Copyright © 2026 {AUTHOR}. All rights reserved.</p>
 <p>No part of this book may be copied, stored, or shared in any form without written permission from the author,
 except for short quotes in a book review.</p>
 <p>This is a work of fiction. The people, places, schools, and events come from the author's imagination or are used in a
 made-up way. Any match to real people, living or dead, or to real places or events is by chance.</p>
-<p>The inventions in this book are pretend. Please do not try to build or ride any of them.</p>
-<p>No possums were harmed. One shoe was.</p>
+<p>The inventions in this book are pretend. Please do not try to build, ride, or get swallowed by any of them.</p>
+<p>No possums were harmed. Thirty-one nails were.</p>
 <p>First edition</p></section>
 <section class="toc"><h1>What's in Here</h1>{''.join(toc[:0])}<a class="tc" href="#mains"><b>★</b><span>Meet the Mains</span></a>{''.join(toc)}</section>
 <div id="mains">{mains.replace('<section class="main">', '<section class="main first"><div class="mt">MEET THE MAINS</div>', 1)}</div>"""
@@ -222,7 +224,7 @@ def render(story, back, art, fonts, tight=()):
     from weasyprint import CSS, HTML
     from weasyprint.text.fonts import FontConfiguration
     fc = FontConfiguration()
-    page = f"<html lang='en'><head><title>I Can Explain!</title></head><body>{document(story, back, art, tight)}</body></html>"
+    page = f"<html lang='en'><head><title>I Can Explain! No Girls Allowed</title></head><body>{document(story, back, art, tight)}</body></html>"
     return HTML(string=page).render(stylesheets=[CSS(string=css(fonts), font_config=fc)], font_config=fc)
 
 

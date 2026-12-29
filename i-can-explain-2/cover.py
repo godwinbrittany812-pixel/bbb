@@ -32,14 +32,16 @@ def build(art, fonts, pages, out):
     style = f"""@page {{ size: {total}in {height}in; margin: 0 }} body {{ margin: 0 }}
     div {{ box-sizing: border-box }} .a {{ position: absolute }}
     .front {{ left: {fw + sp}in; top: 0; width: {fw}in; height: {height}in; background: url({pic('cover')}) center / cover; overflow: hidden }}
-    .spine {{ left: {fw}in; top: 0; width: {sp}in; height: {height}in; background: #e4572e; overflow: hidden }}
-    .back {{ left: 0; top: 0; width: {fw}in; height: {height}in; background: #17456e; color: #fff }}
+    .spine {{ left: {fw}in; top: 0; width: {sp}in; height: {height}in; background: #c1272d; overflow: hidden }}
+    .back {{ left: 0; top: 0; width: {fw}in; height: {height}in; background: #3b2069; color: #fff }}
     .sub {{ left: .6in; right: .725in; bottom: .95in; background: #ffd23f; border: 3.5pt solid #111; border-radius: .12in; text-align: center;
       font: 19.5pt/1.12 Bangers; color: #111; padding: .08in .1in }}
     .auth {{ left: 0; width: {W}in; bottom: .48in; text-align: center }}
     .auth span {{ font: 19pt/1 Bangers; background: #111; color: #fff; padding: .05in .2in; border-radius: .1in }}
-    .badge {{ right: .5in; top: 6.15in; width: .95in; height: .95in; border-radius: 50%; background: #c1272d; border: 3pt solid #111; color: #fff;
-      font: 17pt/1 Bangers; text-align: center; padding-top: .24in; transform: rotate(9deg) }}
+    .badge {{ left: .32in; top: 1.62in; width: .95in; height: .95in; border-radius: 50%; background: #c1272d; border: 3pt solid #111; color: #fff;
+      font: 17pt/1 Bangers; text-align: center; padding-top: .24in; transform: rotate(-9deg) }}
+    .sign {{ left: 1.45in; top: 1.62in; width: 3.1in; background: #b98a55; border: 3.5pt solid #111; border-radius: .06in; text-align: center;
+      font: 29pt/1 Bangers; color: #8e1616; padding: .11in 0 .09in; transform: rotate(-3deg) }}
     .st {{ transform: rotate(90deg); transform-origin: 0 0; left: {sp / 2 + .155}in; top: .6in; width: 8in; height: .31in; line-height: .31in;
       font: 19pt/.31in Bangers; color: #fff; white-space: nowrap }}
     .st span {{ float: right; font-size: 14pt }}
@@ -47,23 +49,23 @@ def build(art, fonts, pages, out):
     .blurb {{ font: 13.2pt/1.42 Andika; left: .65in; top: 1.75in; width: 4.95in }} .blurb p {{ margin: 0 0 .1in }}
     .pal {{ height: 1.55in; width: 1.55in; border: 3pt solid #111; border-radius: .1in; background: #fff }}
     .tag {{ font: 14pt/1.2 Hand; color: #ffd23f; left: .65in; top: 7.95in; width: 2.5in }}"""
-    blurb = ["Jonathan Reyes just moved from Austin, Texas, to Possum Creek, North Carolina. It's his first day of school. The dog ate his "
-             "sneakers. All he has left are cowboy boots.",
-             "So when the biggest kid on the playground asks about the boots, Jonathan panics. He says he's a **champion bull rider.**",
-             "He has been on a pony. Once. He screamed.",
-             "Now the whole school wants to see him ride, and he has three weeks, two new friends, one top-secret treehouse, and a robot bull "
-             "made out of a washing machine.",
-             "What could go wrong? *(There's a list.)*"]
-    page = f"""<html lang="en"><head><title>I Can Explain! Cover</title></head><body>
-    <div class="a back"><div class="a hook">I only told ONE lie.<br>It got a little big.</div>
+    blurb = ["The treehouse has a secret room. Four boys found it. They also found an old sign that says **NO GIRLS ALLOWED.**",
+             "Jonathan Reyes knows it's a dumb sign. He knows who built half that treehouse, too. So does he say something? "
+             "Nope. He holds the nails.",
+             "So Wren picks up her chair and walks out. Now she has her own fort. There are googly eyes on *everything.*",
+             "And the boys' plan to win the Frostival is a giant snow machine called the Abominable. It has a "
+             "cannon for a nose. It has teeth. It won't turn off.",
+             "What could go wrong? *(There's a longer list.)*"]
+    page = f"""<html lang="en"><head><title>I Can Explain! No Girls Allowed Cover</title></head><body>
+    <div class="a back"><div class="a hook">It was ONE dumb sign.<br>It got a little out of hand.</div>
       <div class="a blurb">{''.join(f'<p>{inline(p)}</p>' for p in blurb)}</div>
-      <img class="a pal" style="left:.65in;top:6.1in" src="{pic('m_brisket')}"><img class="a pal" style="left:2.35in;top:6.1in" src="{pic('m_gary')}">
+      <img class="a pal" style="left:.65in;top:6.1in" src="{pic('m_wren')}"><img class="a pal" style="left:2.35in;top:6.1in" src="{pic('m_brisket')}">
       <img class="a pal" style="left:4.05in;top:6.1in" src="{pic('m_lucy')}">
-      <div class="a tag">Full-color comic pictures!<br>For kids 11 to 13 who have ever said something dumb.</div></div>
-    <div class="a spine"><div class="a st"><span>{AUTHOR}</span>I CAN EXPLAIN!</div></div>
+      <div class="a tag">Full-color comic pictures!<br>For kids 11 to 13 who have ever kept quiet at the wrong time.</div></div>
+    <div class="a spine"><div class="a st"><span>{AUTHOR}</span>I CAN EXPLAIN! 2: NO GIRLS ALLOWED</div></div>
     <div class="a front">{outlined("I CAN EXPLAIN!", 74, "#ffffff", W, .36)}
-      <div class="a badge">BOOK<br>ONE</div>
-      <div class="a sub">One New Kid, One Giant Lie,<br>and One Runaway Robot Bull</div><div class="a auth"><span>{AUTHOR}</span></div></div>
+      <div class="a badge">BOOK<br>TWO</div><div class="a sign">NO GIRLS ALLOWED</div>
+      <div class="a sub">One Dumb Sign, One Treehouse War,<br>and One Abominable Snow Machine</div><div class="a auth"><span>{AUTHOR}</span></div></div>
     </body></html>"""
     fc = FontConfiguration()
     faces = "".join(p + "}" for p in css(fonts).split("}") if p.startswith("@font-face"))

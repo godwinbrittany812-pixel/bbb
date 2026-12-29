@@ -17,7 +17,7 @@ class BuildTest(unittest.TestCase):
         story, back = build.load()
         kinds = [k for k, _ in story]
         self.assertEqual(kinds.count("part"), 5)
-        self.assertEqual(kinds.count("chapter"), 27)
+        self.assertEqual(kinds.count("chapter"), 29)
         for k, v in story + back:
             if k == "img":
                 self.assertIn(v, build.IMG)
